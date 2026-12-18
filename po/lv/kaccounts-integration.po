@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kaccounts-integration package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaccounts-integration\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-08-28 09:39+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +40,7 @@ msgctxt ""
 "Button which spawns a dialog allowing the user to change the displayed "
 "account's human-readable name"
 msgid "Change Account Display Name"
-msgstr "Mainīt konta parādāmo nosaukumu"
+msgstr "Mainīt konta attēlojamo nosaukumu"
 
 #: src/kcm/ui/AccountDetails.qml:81
 #, kde-format
@@ -60,7 +61,7 @@ msgid ""
 "change its display name by clicking the edit icon above."
 msgstr ""
 "Šim kontam nav pieejami konfigurējami pakalpojumi. Joprojām varat mainīt tā "
-"parādāmo vārdu, spiežot uz tā rediģēšanas pogas."
+"attēlojamo nosaukumu, noklikšķinot uz rediģēšanas ikonas augšā."
 
 #: src/kcm/ui/AvailableAccounts.qml:20
 #, kde-format
@@ -91,8 +92,7 @@ msgstr "Vēl nav pievienotu kontu"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click <interface>Add Account…</interface> to add one"
-msgstr ""
-"Spiediet uz <interface>Pievienot jaunu kontu…</interface>, lai pievienotu"
+msgstr "Spiediet uz <interface>Pievienot kontu…</interface>, lai pievienotu"
 
 #: src/kcm/ui/RemoveAccountDialog.qml:22
 #, kde-format
@@ -138,7 +138,7 @@ msgctxt ""
 "Label for the text field used to enter a new human-readable name for an "
 "account"
 msgid "Enter new name:"
-msgstr "Ievadīt jaunu nosaukumu:"
+msgstr "Ievadiet jaunu nosaukumu:"
 
 #: src/lib/changeaccountdisplaynamejob.cpp:76
 #, kde-format
@@ -153,7 +153,7 @@ msgstr "Nav kontu pārvaldītāja — tas nav forši."
 #: src/lib/changeaccountdisplaynamejob.cpp:86
 #, kde-format
 msgid "The display name cannot be empty"
-msgstr "Parādāmais nosaukums nevar būt tukšs"
+msgstr "Attēlojamais nosaukums nevar būt tukšs"
 
 #: src/lib/createaccountjob.cpp:93
 #, kde-format
